@@ -1,0 +1,11 @@
+.container_buttonLinks {
+  padding: 0 2% 50px;
+  width: 100%;
+}
+
+.lista_links {
+  flex-direction: column;
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}

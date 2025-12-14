@@ -1,0 +1,19 @@
+.link {
+  box-shadow: 0 0 4px 0 #cccccc;
+  background-color: #131321;
+  text-decoration: none;
+  align-items: center;
+  padding: 15px 5%;
+  transition: 0.3s;
+  cursor: pointer;
+  color: #fff;
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+
+.link:hover {
+  background-color: #fff;
+  transform: scale(0.975);
+  color: #131321;
+}

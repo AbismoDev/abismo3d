@@ -1,0 +1,49 @@
+.container_cardProfile {
+  width: 100%;
+}
+
+.container_photos {
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  display: flex;
+}
+
+.container_photoBanner {
+  height: 180px;
+  width: 100%;
+}
+
+.container_photoBanner img {
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+  object-fit: cover;
+  height: 180px;
+  width: 100%;
+  border-bottom: 1px solid #fff;
+}
+
+.container_photoProfile {
+  border: 1px solid #fff;
+  top: calc(100% - 50px);
+  border-radius: 50%;
+  position: absolute;
+  height: 100px;
+  width: 100px;
+}
+
+.container_photoProfile img {
+  object-fit: cover;
+  border-radius: 50%;
+  height: 98px;
+  width: 100%;
+}
+
+.texto_header {
+  flex-direction: column;
+  padding: 50px 2% 0;
+  color: whitesmoke;
+  align-items: center;
+  text-align: center;
+  display: flex;
+}
